@@ -24,12 +24,15 @@ return {
       return random_normal_icon()
     end
 
-
     require('barbar').setup({
       icons = {
-        separator = { left = ' ', right = '' },
+        button = "",
+        separator = { left = " ", right = " / " },
+        -- separator = { left = ' ', right = '' },
         inactive = {
-          separator = { left = ' ', right = '' },
+          button = "",
+          separator = { left = " ", right = " / " },
+          -- separator = { left = ' ', right = '' },
         },
         buffer_number = true,
         separator_at_end = false,
@@ -45,6 +48,7 @@ return {
           [vim.diagnostic.severity.HINT] = { enabled = true },
         },
       },
+      highlight_alternate = false,
     })
 
     -- auto command when adding a  new buffer to run BufferOrderByBufferNumber

@@ -14,55 +14,62 @@ return {
     end
 
     local colors = {
-      blue   = '#80a0ff',
-      cyan   = '#79dac8',
-      black  = '#080808',
-      white  = '#c6c6c6',
-      red    = '#ff5189',
-      violet = '#d183e8',
-      grey   = '#303030',
-      yellow = '#ffff00',
-      orange = '#ffa64d',
+      active_bg = 'NONE',
+      active_fg = '#ffffff',
+      inactive_bg = 'NONE',
+      inactive_fg = '#9A9A9A',
+      blue = '#61AFEF',
+      red = '#E06C75',
+      yellow = '#E5C07B',
+      orange = '#E28743',
+      black = '#080808',
+      white = '#c6c6c6',
+      grey = '#303030',
     }
-
-    local function modified()
-      if vim.bo.modified then
-        return '+'
-      elseif not vim.bo.modifiable or vim.bo.readonly then
-        return '-'
-      end
-      return ''
-    end
 
     local bubbles_theme = {
       normal = {
-        a = { fg = colors.black, bg = colors.white },
-        b = { fg = colors.white, bg = colors.grey },
-        c = { fg = colors.white },
-        x = { fg = colors.white }, -- update this after load
-        z = { fg = colors.black, bg = colors.white },
+        a = { fg = colors.active_fg, bg = colors.active_bg, gui = 'bold' },
+        b = { fg = colors.inactive_fg },
+        c = { fg = colors.inactive_fg },
+        x = { fg = colors.inactive_fg },
+        y = { fg = colors.inactive_fg },
+        z = { fg = colors.active_fg, bg = colors.active_bg, gui = 'bold' },
       },
 
-      insert = { a = { fg = colors.black, bg = colors.yellow } },
-      visual = { a = { fg = colors.black, bg = colors.blue } },
-      replace = { a = { fg = colors.black, bg = colors.red } },
-      command = { a = { fg = colors.black, bg = colors.orange } },
+      insert = { a = { fg = colors.black, bg = colors.blue, gui = 'bold' } },
+      visual = { a = { fg = colors.black, bg = '#C678DD', gui = 'bold' } },
+      replace = { a = { fg = colors.black, bg = colors.red, gui = 'bold' } },
+      command = { a = { fg = colors.black, bg = colors.orange, gui = 'bold' } },
 
       inactive = {
-        a = { fg = colors.white, bg = colors.black },
-        b = { fg = colors.white, bg = colors.black },
-        c = { fg = colors.white },
+        a = { fg = colors.inactive_fg },
+        b = { fg = colors.inactive_fg },
+        c = { fg = colors.inactive_fg },
       },
     }
 
     require('lualine').setup {
       options = {
         theme = get_theme() or bubbles_theme,
-        component_separators = '',
-        section_separators = { left = '', right = '' },
+        component_separators = { left = ' ', right = ' ' },
+        section_separators = { left = ' ', right = ' ' },
       },
       sections = {
-        lualine_a = { { 'mode', separator = { left = '' }, right_padding = 2 } },
+        lualine_a = {
+          {
+            'mode',
+            cond = function() return vim.fn.mode(1):sub(1, 1) == 'n' end,
+            separator = { left = ' ', right = ' ' },
+            right_padding = 2,
+          },
+          {
+            'mode',
+            cond = function() return vim.fn.mode(1):sub(1, 1) ~= 'n' end,
+            separator = { left = '', right = '' },
+            right_padding = 2,
+          },
+        },
         lualine_b = {
           { "encoding", },
           { "fileformat", },
@@ -74,15 +81,13 @@ return {
             'diagnostics',
             source = { 'nvim' },
             sections = { 'error' },
-            diagnostics_color = { error = { bg = colors.red, fg = colors.white } },
-            separator = { left = '', right = '' },
+            diagnostics_color = { error = { fg = colors.red } },
           },
           {
             'diagnostics',
             source = { 'nvim' },
             sections = { 'warn' },
-            diagnostics_color = { warn = { bg = colors.orange, fg = colors.white } },
-            separator = { left = '', right = '' },
+            diagnostics_color = { warn = { fg = colors.orange } },
           },
           {
             '%w',
@@ -111,7 +116,18 @@ return {
           { 'filename', file_status = false, path = 1 },
         },
         lualine_z = {
-          { 'location', separator = { right = '' }, left_padding = 2 },
+          {
+            'location',
+            cond = function() return vim.fn.mode(1):sub(1, 1) == 'n' end,
+            separator = { left = ' ', right = ' ' },
+            left_padding = 2,
+          },
+          {
+            'location',
+            cond = function() return vim.fn.mode(1):sub(1, 1) ~= 'n' end,
+            separator = { left = '', right = '' },
+            left_padding = 2,
+          },
         },
       },
       inactive_sections = {

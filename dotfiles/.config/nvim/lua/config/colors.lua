@@ -97,8 +97,9 @@ end
 local function apply_buffer_colors()
   local buffer_colors = {
     active = {
-      bg = '#BCBDBD',
-      fg = '#3C3D3D',
+      -- bg = '#BCBDBD',
+      bg = 'NONE',
+      fg = '#ffffff',
       hint = '#E06C75',
       warn = '#E28743',
       info = '#76b5c5',
@@ -106,8 +107,9 @@ local function apply_buffer_colors()
       error = '#EF2015',
     },
     inactive = {
-      bg = '#2C2C2B',
-      fg = '#ffffff',
+      -- bg = '#2C2C2B',
+      bg = 'NONE',
+      fg = '#3C3D3D',
       hint = '#56B6C2',
       warn = '#E5C07B',
       info = '#61AFEF',
