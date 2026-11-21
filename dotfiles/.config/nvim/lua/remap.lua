@@ -58,10 +58,6 @@ vim.keymap.set("n", "<leader><S-L>", "<C-W>l")
 -- vim.keymap.set("n", "<C-d>", "<C-d>zz", { noremap = true })
 -- vim.keymap.set("n", "<C-u>", "<C-u>zz", { noremap = true })
 
-vim.keymap.set("n", "[c", function()
-  require("treesitter-context").go_to_context(vim.v.count1) -- jump to immediate context
-end, { silent = true })
-
 vim.keymap.set("n", "<leader>cx", ":call VrcQuery()<CR>", { noremap = true })
 
 BUFNUM_GROUP = vim.api.nvim_create_augroup("BufferNumber", { clear = true })
