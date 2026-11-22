@@ -10,8 +10,9 @@ require("remap")
 
 WITH_CATS = module_exists("nixCats")
 
-local theme_index = 5
+local theme_index = 1
 local themes = {
+  "noctalia",
   "poimandres",
   "NeoSolarized",
   "oh-lucy",
@@ -46,3 +47,13 @@ end
 vim.cmd("TransparentEnable")
 
 SC()
+
+local palette_signal = vim.uv.new_signal()
+_G.__palette_signal = palette_signal
+
+local ok, err = palette_signal:start("sigusr1", vim.schedule_wrap(function()
+  package.loaded.palette = nil
+  vim.cmd.colorscheme("noctalia")
+end))
+
+if not ok then vim.notify("SIGUSR1 listener failed: " .. tostring(err)) end

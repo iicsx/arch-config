@@ -214,15 +214,26 @@ local function set_diagnostics_colors()
   vim.api.nvim_set_hl(0, "DiagnosticSignHint", { fg = "#50fa7b", bg = "NONE" })
 end
 
+-- local function remove_barbar_background()
+--   for _, g in ipairs({
+--     "TabLine", "TabLineFill", "TabLineSel",
+--     "BufferCurrentIndex",
+--     "BufferCurrentMod",
+--     "BufferCurrentSign",
+--     "BufferCurrentTarget",
+--   }) do
+--     vim.api.nvim_set_hl(0, g, { bg = "none" })
+--   end
+-- end
+
 -- exposing this globally for ad-hoc use
 function SC(color)
   color = color or DEFAULT_COLOR
   DEFAULT_COLOR = color
-  vim.cmd.colorscheme(color)
 
-  vim.api.nvim_set_hl(0, "FloatBorder", {
-    fg = "#6386C9",
-  })
+  if color ~= nil then
+    vim.cmd.colorscheme(color)
+  end
 end
 
 vim.api.nvim_create_autocmd("ColorScheme", {
@@ -248,9 +259,5 @@ vim.api.nvim_create_autocmd("ColorScheme", {
 
     apply_buffer_colors()
     set_diagnostics_colors()
-
-    vim.api.nvim_set_hl(0, "FloatBorder", {
-      fg = "#6386C9",
-    })
   end
 })

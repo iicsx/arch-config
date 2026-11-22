@@ -27,11 +27,11 @@ return {
     require('barbar').setup({
       icons = {
         button = "",
-        separator = { left = " ", right = " / " },
+        separator = { left = "  ", right = " / " },
         -- separator = { left = ' ', right = '' },
         inactive = {
           button = "",
-          separator = { left = " ", right = " / " },
+          separator = { left = "  ", right = " / " },
           -- separator = { left = ' ', right = '' },
         },
         buffer_number = true,
