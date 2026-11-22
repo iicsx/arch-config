@@ -1,0 +1,66 @@
+# Noctalia-generated NeoMutt palette
+# Template variables are resolved by Noctalia from its active wallpaper palette.
+
+color attachment  {{colors.secondary.default.hex}} {{colors.surface.default.hex}}
+color bold        {{colors.on_surface.default.hex}} {{colors.surface.default.hex}}
+color error       {{colors.error.default.hex}} {{colors.surface.default.hex}}
+color hdrdefault  {{colors.on_surface_variant.default.hex}} {{colors.surface.default.hex}}
+color indicator   {{colors.on_secondary_container.default.hex}} {{colors.secondary_container.default.hex}}
+color markers     {{colors.outline.default.hex}} {{colors.surface.default.hex}}
+color normal      {{colors.on_surface.default.hex}} {{colors.surface.default.hex}}
+color quoted      {{colors.on_surface_variant.default.hex}} {{colors.surface.default.hex}}
+color quoted1     {{colors.primary.default.hex}} {{colors.surface.default.hex}}
+color quoted2     {{colors.secondary.default.hex}} {{colors.surface.default.hex}}
+color quoted3     {{colors.tertiary.default.hex}} {{colors.surface.default.hex}}
+color quoted4     {{colors.primary.default.hex}} {{colors.surface.default.hex}}
+color quoted5     {{colors.secondary.default.hex}} {{colors.surface.default.hex}}
+color search      {{colors.on_primary.default.hex}} {{colors.primary.default.hex}}
+color signature   {{colors.tertiary.default.hex}} {{colors.surface.default.hex}}
+color status      {{colors.on_surface.default.hex}} {{colors.surface_container_high.default.hex}}
+color tilde       {{colors.outline.default.hex}} {{colors.surface.default.hex}}
+color tree        {{colors.primary.default.hex}} {{colors.surface.default.hex}}
+color underline   {{colors.primary.default.hex}} {{colors.surface_container.default.hex}}
+
+color sidebar_divider {{colors.outline_variant.default.hex}} {{colors.surface.default.hex}}
+color sidebar_new     {{colors.tertiary.default.hex}} {{colors.surface.default.hex}}
+color sidebar_unread  {{colors.secondary.default.hex}} {{colors.surface.default.hex}}
+color sidebar_indicator {{colors.primary.default.hex}} {{colors.surface.default.hex}}
+color sidebar_highlight {{colors.on_primary.default.hex}} {{colors.surface.default.hex}}
+
+# Message index states
+color index {{colors.primary.default.hex}} {{colors.surface.default.hex}} ~N
+color index {{colors.secondary.default.hex}} {{colors.surface.default.hex}} ~O
+color index {{colors.tertiary.default.hex}} {{colors.surface.default.hex}} ~P
+color index {{colors.tertiary.default.hex}} {{colors.surface.default.hex}} ~F
+color index {{colors.secondary.default.hex}} {{colors.surface.default.hex}} ~Q
+color index {{colors.error.default.hex}} {{colors.surface.default.hex}} ~=
+color index {{colors.on_secondary_container.default.hex}} {{colors.secondary_container.default.hex}} ~T
+color index {{colors.on_error_container.default.hex}} {{colors.error_container.default.hex}} ~D
+
+color index_author {{colors.on_surface.default.hex}} {{colors.surface.default.hex}} '.*'
+color index_date {{colors.primary.default.hex}} {{colors.surface.default.hex}}
+color index_number {{colors.tertiary.default.hex}} {{colors.surface.default.hex}}
+color index_author {{colors.secondary.default.hex}} {{colors.surface.default.hex}} ~T
+color index_author {{colors.secondary.default.hex}} {{colors.surface.default.hex}} ~F
+color tree {{colors.primary.default.hex}} {{colors.surface.default.hex}}
+
+color header {{colors.primary.default.hex}} {{colors.surface.default.hex}} "^(To:|From:)"
+color header {{colors.secondary.default.hex}} {{colors.surface.default.hex}} "^Subject:"
+color header {{colors.tertiary.default.hex}} {{colors.surface.default.hex}} "^X-Spam-Status:"
+color header {{colors.tertiary.default.hex}} {{colors.surface.default.hex}} "^Received:"
+color header {{colors.secondary.default.hex}} {{colors.surface.default.hex}} "^Date:"
+
+color compose header           {{colors.on_surface.default.hex}} {{colors.surface.default.hex}}
+color compose security_encrypt {{colors.secondary.default.hex}} {{colors.surface.default.hex}}
+color compose security_sign    {{colors.primary.default.hex}} {{colors.surface.default.hex}}
+color compose security_both    {{colors.tertiary.default.hex}} {{colors.surface.default.hex}}
+color compose security_none    {{colors.error.default.hex}} {{colors.surface.default.hex}}
+
+# Links in body elements
+color body {{colors.tertiary.default.hex}} {{colors.surface.default.hex}} "[a-z]{3,255}://[[:graph:]]*"
+color body {{colors.tertiary.default.hex}} {{colors.surface.default.hex}} "([-[:alnum:]]+\\.)+([0-9]{1,3}|[-[:alpha:]]+)/[[:graph:]]*"
+color body {{colors.tertiary.default.hex}} {{colors.surface.default.hex}} "([-[:alnum:]]+\\.){2,255}[-[:alpha:]]{2,10}"
+
+# Mail addresses in body elements
+color body {{colors.tertiary.default.hex}} {{colors.surface.default.hex}} "[-a-z_0-9.%$]+@[-a-z_0-9.]+\\.[-a-z][-a-z]+"
+color body {{colors.tertiary.default.hex}} {{colors.surface.default.hex}} "mailto:[-a-z_0-9.]+@[-a-z_0-9.]+"

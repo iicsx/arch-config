@@ -1,0 +1,8 @@
+[theme.templates.user.neomutt]
+input_path = "./templates/neomutt/template.muttrc"
+output_path = "$XDG_CONFIG_HOME/mutt/noctalia/colors.muttrc"
+
+[theme.templates.user.nvim]
+input_path = "./templates/nvim/template.lua"
+output_path = "$XDG_CONFIG_HOME/nvim/lua/palette.lua"
+post_hook = "bash '{{ config_dir }}/templates/nvim/apply.sh'"
