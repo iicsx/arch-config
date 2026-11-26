@@ -214,18 +214,6 @@ local function set_diagnostics_colors()
   vim.api.nvim_set_hl(0, "DiagnosticSignHint", { fg = "#50fa7b", bg = "NONE" })
 end
 
--- local function remove_barbar_background()
---   for _, g in ipairs({
---     "TabLine", "TabLineFill", "TabLineSel",
---     "BufferCurrentIndex",
---     "BufferCurrentMod",
---     "BufferCurrentSign",
---     "BufferCurrentTarget",
---   }) do
---     vim.api.nvim_set_hl(0, g, { bg = "none" })
---   end
--- end
-
 -- exposing this globally for ad-hoc use
 function SC(color)
   color = color or DEFAULT_COLOR

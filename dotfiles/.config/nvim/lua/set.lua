@@ -36,3 +36,4 @@ vim.g.maplocalleader = "\\"
 vim.opt.splitright = true
 
 vim.opt.conceallevel = 1
+vim.opt.fillchars:append({ eob = '', vert = '', horiz = '' })
