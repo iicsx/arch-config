@@ -13,9 +13,6 @@ local lsp_servers = {
 }
 vim.lsp.enable(lsp_servers)
 
--- vim.lsp.handlers["textDocument/hover"] = function() vim.lsp.buf.hover { border = "rounded" } end
-
-vim.lsp.handlers["textDocument/signatureHelp"] = function() vim.lsp.buf.handlers.signature_help { border = "rounded" } end
 
 vim.api.nvim_create_autocmd('LspAttach', {
   callback = function(ev)
@@ -30,7 +27,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
       vim.lsp.buf.definition()
     end, opts)
     vim.keymap.set("n", "K", function()
-      vim.lsp.buf.hover({ border = "rounded", max_height = 25, max_width = 120 })
+      vim.lsp.buf.hover({ max_height = 25, max_width = 120 })
     end, opts)
     vim.keymap.set("n", "<leader>vws", function()
       vim.lsp.buf.workspace_symbol()

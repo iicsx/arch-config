@@ -4,6 +4,8 @@ local function module_exists(name)
   return ok
 end
 
+BORDER_STYLE = "single"
+
 require("set")
 require("lsp")
 require("remap")

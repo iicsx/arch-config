@@ -8,11 +8,9 @@ return {
       },
       float = {
         padding = 3,
-        border = "rounded",
       },
       confirmation = {
         padding = 3,
-        border = "rounded",
       },
     })
 

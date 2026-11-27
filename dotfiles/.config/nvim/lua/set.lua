@@ -21,6 +21,7 @@ vim.opt.hlsearch = true
 vim.opt.incsearch = true
 
 vim.opt.termguicolors = true
+vim.opt.winborder = BORDER_STYLE
 
 vim.opt.scrolloff = 8
 vim.opt.signcolumn = "yes"

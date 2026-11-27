@@ -22,7 +22,7 @@ require("lazy").setup({
   ui = {
     size = { width = 0.5, height = 0.8 },
     wrap = true,
-    border = "rounded",
+    border = BORDER_STYLE,
     backdrop = 100,
     title_pos = "center",
     pills = true,

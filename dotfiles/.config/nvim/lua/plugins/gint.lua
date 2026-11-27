@@ -6,9 +6,6 @@ return {
   },
   config = function()
     require("gint").setup({
-      default = {
-        border = "rounded"
-      },
       status = {
         enable = true,
       },

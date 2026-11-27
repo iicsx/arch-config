@@ -15,14 +15,6 @@ return {
 
     cmp.setup({
       mapping = cmp_mappings,
-      window = {
-        completion = {
-          border = "rounded",
-        },
-        documentation = {
-          border = "rounded",
-        },
-      },
       sources = cmp.config.sources({
         { name = 'nvim_lsp' },
         { name = 'path' },

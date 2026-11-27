@@ -1,3 +1,7 @@
+local border_chars = BORDER_STYLE == "rounded"
+    and { "─", "│", "─", "│", "╭", "╮", "╯", "╰" }
+  or { "─", "│", "─", "│", "┌", "┐", "┘", "└" }
+
 return {
   "nvim-telescope/telescope.nvim",
   dependencies = {
@@ -12,6 +16,11 @@ return {
         fzf = {}
       },
       defaults = {
+        borderchars = {
+          prompt = border_chars,
+          results = border_chars,
+          preview = border_chars,
+        },
         mappings = {
           i = { ["<C-x>"] = require("telescope.actions").select_vertical },
           n = { ["<C-x>"] = require("telescope.actions").select_vertical },
