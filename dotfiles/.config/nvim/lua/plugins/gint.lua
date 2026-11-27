@@ -1,6 +1,5 @@
 return {
   "iicsx/gint-nvim",
-  cmd = { "GitStatus", "GintCommit" },
   dependencies = {
     "tpope/vim-fugitive",
   },
@@ -8,10 +7,12 @@ return {
     require("gint").setup({
       status = {
         enable = true,
+        border = BORDER_STYLE
       },
       commit = {
-        enable = true
-      }
+        enable = true,
+        border = BORDER_STYLE
+      },
     })
 
     vim.keymap.set("n", "<leader>gs", ":GintStatus<CR>", {})
