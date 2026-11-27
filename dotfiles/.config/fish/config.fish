@@ -4,6 +4,8 @@ export QT_QPA_PLATFORMTHEME="qt6ct"
 
 if status is-interactive
     set fish_greeting
+    bind (printf '\e[1;5D') backward-bigword
+    bind (printf '\e[1;5C') forward-bigword
 
     if command -q starship
       # starship init fish | source
