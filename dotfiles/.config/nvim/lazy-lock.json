@@ -29,7 +29,7 @@
   "nvim-ts-autotag": { "branch": "main", "commit": "d7220b55e16ed3c04e88086256def5d282429493" },
   "nvim-web-devicons": { "branch": "master", "commit": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c" },
   "obsidian-bridge.nvim": { "branch": "main", "commit": "28f076e861900902ee2e01c874a0195b64ca03b6" },
-  "obsidian-local-rest-api": { "branch": "main", "commit": "a97ef7139e53954aac7264f7049816594b9f5f80" },
+  "obsidian-local-rest-api": { "branch": "main", "commit": "ef36bf3a7ec4a05a728e4e474d5a448c3aa33c0d" },
   "obsidian.nvim": { "branch": "main", "commit": "726b60c89f4bafef267a714ea1faa1335bdd414a" },
   "oh-lucy.nvim": { "branch": "main", "commit": "2d94e9b03efe4c50f4653b6f2b7b200d970fe1aa" },
   "oil.nvim": { "branch": "master", "commit": "d3733d933833a0e59b813ecec99341527adf0c28" },

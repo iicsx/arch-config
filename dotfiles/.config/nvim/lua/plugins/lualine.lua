@@ -37,10 +37,10 @@ return {
         z = { fg = colors.active_fg, bg = colors.active_bg, gui = 'bold' },
       },
 
-      insert = { a = { fg = colors.black, bg = colors.blue, gui = 'bold' } },
-      visual = { a = { fg = colors.black, bg = '#C678DD', gui = 'bold' } },
-      replace = { a = { fg = colors.black, bg = colors.red, gui = 'bold' } },
-      command = { a = { fg = colors.black, bg = colors.orange, gui = 'bold' } },
+      insert = { a = { fg = colors.blue, bg = colors.none, gui = 'bold' } },
+      visual = { a = { fg = '#C678DD', bg = colors.none, gui = 'bold' } },
+      replace = { a = { fg = colors.red, bg = colors.none, gui = 'bold' } },
+      command = { a = { fg = colors.orange, bg = colors.none, gui = 'bold' } },
 
       inactive = {
         a = { fg = colors.inactive_fg },
@@ -60,13 +60,13 @@ return {
           {
             'mode',
             cond = function() return vim.fn.mode(1):sub(1, 1) == 'n' end,
-            separator = { left = ' ', right = ' ' },
+            fmt = function(str) return '[' .. str .. ']' end,
             right_padding = 2,
           },
           {
             'mode',
             cond = function() return vim.fn.mode(1):sub(1, 1) ~= 'n' end,
-            separator = { left = '', right = '' },
+            fmt = function(str) return '[' .. str .. ']' end,
             right_padding = 2,
           },
         },
@@ -119,13 +119,13 @@ return {
           {
             'location',
             cond = function() return vim.fn.mode(1):sub(1, 1) == 'n' end,
-            separator = { left = ' ', right = ' ' },
+            fmt = function(str) return '[' .. str .. ']' end,
             left_padding = 2,
           },
           {
             'location',
             cond = function() return vim.fn.mode(1):sub(1, 1) ~= 'n' end,
-            separator = { left = '', right = '' },
+            fmt = function(str) return '[' .. str .. ']' end,
             left_padding = 2,
           },
         },

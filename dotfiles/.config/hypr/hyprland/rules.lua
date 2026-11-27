@@ -10,7 +10,7 @@ hl.window_rule({
     class = "^(kitty)$",
   },
   fullscreen_state = "0 0",
-  opacity = 0.95,
+  opacity = 1.0,
   no_blur = true
 })
 
@@ -31,11 +31,11 @@ hl.window_rule({
 
 hl.window_rule({
   match = {
-    title = "^(floating-foot)$",
+    title = "^(floating-terminal)$",
   },
   float = true,
-  size = "(monitor_w*0.27) (monitor_h*0.4)",
-  move = "((cursor_x)-(monitor_w*0.1285)) ((cursor_y)-(monitor_h*0.2))",
+  size = "(monitor_w*0.34) (monitor_h*0.4)",
+  move = "((cursor_x)-(monitor_w*0.17) ((cursor_y)-(monitor_h*0.2))",
 })
 
 hl.window_rule({

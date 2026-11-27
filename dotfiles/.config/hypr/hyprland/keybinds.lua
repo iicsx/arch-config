@@ -13,7 +13,7 @@ hl.bind("XF86AudioLowerVolume",
 
 --#! General
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("kitty --start-as=minimized"))
-hl.bind("SUPER+SHIFT + Q", hl.dsp.exec_cmd("kitty --start-as=minimized --title floating-foot"))
+hl.bind("SUPER+SHIFT + Q", hl.dsp.exec_cmd("kitty --start-as=minimized --title floating-terminal"))
 -- open foot and use the pi command
 hl.bind("SUPER + P", hl.dsp.exec_cmd("foot -e fish -c pi"))
 
@@ -27,7 +27,8 @@ hl.bind("SUPER+SHIFT + V", hl.dsp.exec_cmd("vesktop --user-agent-os windows"))
 
 --#! Actions
 -- Source: ./per-desktop-binds/noctalia.conf — convert this file to Lua and ensure it is on Lua's package.path.
-require("hyprland.per-desktop-binds.noctalia")
+-- require("hyprland.per-desktop-binds.noctalia")
+require("hyprland.per-desktop-binds.folio")
 
 -- Screenshot, Record, OCR, Color picker, Clipboard history
 hl.bind("CTRL+SUPER + V",

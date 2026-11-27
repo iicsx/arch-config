@@ -6,6 +6,6 @@ require("hyprland.colors")
 require("hyprland.animations")
 require("hyprland.keybinds")
 
-require("noctalia.noctalia-colors")
+-- require("noctalia.noctalia-colors")
 -- For Noctalia Color templates
-require("noctalia").apply_theme()
+-- require("noctalia").apply_theme()

@@ -154,14 +154,19 @@ hl.config({
   },
   general = {
     -- Gaps and border
-    gaps_in = 4,
-    gaps_out = 5,
-    gaps_workspaces = 50,
+    gaps_in = 8,
+    gaps_out = {
+      top = 5,
+      bottom = 5,
+      right = 30,
+      left = 30
+    },
+    gaps_workspaces = 0,
     border_size = 1,
     -- Fallback colors
     col = {
-      active_border = "rgba(0DB7D4FF)",
-      inactive_border = "rgba(31313600)",
+      active_border = "rgba(777777ff)",
+      inactive_border = "rgba(333333ff)",
     },
     resize_on_border = true,
     no_focus_fallback = true,
@@ -175,9 +180,9 @@ hl.config({
     smart_resizing = false,
   },
   decoration = {
-    rounding = 15,
+    rounding = 0,
     blur = {
-      enabled = true,
+      enabled = false,
       xray = true,
       special = false,
       new_optimizations = true,
@@ -191,7 +196,7 @@ hl.config({
     },
     -- Shadow
     shadow = {
-      enabled = true,
+      enabled = false,
       range = 20,
       offset = "0 2",
       render_power = 4,
@@ -210,7 +215,7 @@ hl.config({
     dim_special = 0.25,
   },
   animations = {
-    enabled = true,
+    enabled = false,
     -- Animation curves
     -- Animation configs
     -- animation = layers, 1, 2, md3_decel, slide
