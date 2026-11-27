@@ -1,0 +1,11 @@
+{
+  "packages": [
+    {
+      "source": "npm:pi-zentui",
+      "autoload": false,
+      "extensions": [
+        "+extensions/zentui/index.ts"
+      ]
+    }
+  ]
+}

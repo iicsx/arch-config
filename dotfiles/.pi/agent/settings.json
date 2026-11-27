@@ -2,11 +2,14 @@
   "lastChangelogVersion": "1.6.1",
   "packages": [
     "npm:@maplezzk/pi-interactive-subagents",
-    "npm:pi-open-tui"
+    "npm:pi-zentui",
+    "../../source/setup/pi-bytefly",
+    "npm:pi-better-render",
+    "git:github.com/iicsx/pi-tool-renderer"
   ],
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6-luna",
-  "theme": "dark",
+  "theme": "system",
   "enableInstallTelemetry": false,
   "quietStartup": true,
   "terminal": {
@@ -14,7 +17,9 @@
   },
   "tuiMode": "fullscreen",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.7"
+    "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.7",
+    "{\"source\":\"npm:pi-slate\",\"scope\":\"user\"}": "0.4.1",
+    "{\"source\":\"npm:pi-tui-prompt-box\",\"scope\":\"user\"}": "0.2.0"
   },
   "defaultThinkingLevel": "medium"
 }

@@ -1527,7 +1527,8 @@
           "supportsOpenAIGrammarTools": true,
           "supportsAdditionalTools": true,
           "supportsToolSearch": true,
-          "supportsMidConvoSystemMessages": true
+          "supportsMidConvoSystemMessages": true,
+          "supportsMidConvoEffort": true
         },
         "inputLimits": {
           "images": {
@@ -1582,7 +1583,8 @@
           "supportsOpenAIGrammarTools": true,
           "supportsAdditionalTools": true,
           "supportsToolSearch": true,
-          "supportsMidConvoSystemMessages": true
+          "supportsMidConvoSystemMessages": true,
+          "supportsMidConvoEffort": true
         },
         "inputLimits": {
           "images": {
@@ -1637,7 +1639,8 @@
           "supportsOpenAIGrammarTools": true,
           "supportsAdditionalTools": true,
           "supportsToolSearch": true,
-          "supportsMidConvoSystemMessages": true
+          "supportsMidConvoSystemMessages": true,
+          "supportsMidConvoEffort": true
         },
         "inputLimits": {
           "images": {
@@ -1692,7 +1695,8 @@
           "supportsOpenAIGrammarTools": true,
           "supportsAdditionalTools": true,
           "supportsToolSearch": true,
-          "supportsMidConvoSystemMessages": true
+          "supportsMidConvoSystemMessages": true,
+          "supportsMidConvoEffort": true
         },
         "inputLimits": {
           "images": {
@@ -1747,7 +1751,8 @@
           "supportsOpenAIGrammarTools": true,
           "supportsAdditionalTools": true,
           "supportsToolSearch": true,
-          "supportsMidConvoSystemMessages": true
+          "supportsMidConvoSystemMessages": true,
+          "supportsMidConvoEffort": true
         },
         "inputLimits": {
           "images": {
@@ -1802,7 +1807,8 @@
           "supportsOpenAIGrammarTools": true,
           "supportsAdditionalTools": true,
           "supportsToolSearch": true,
-          "supportsMidConvoSystemMessages": true
+          "supportsMidConvoSystemMessages": true,
+          "supportsMidConvoEffort": true
         },
         "inputLimits": {
           "images": {
@@ -1857,7 +1863,8 @@
           "supportsOpenAIGrammarTools": true,
           "supportsAdditionalTools": true,
           "supportsToolSearch": true,
-          "supportsMidConvoSystemMessages": true
+          "supportsMidConvoSystemMessages": true,
+          "supportsMidConvoEffort": true
         },
         "inputLimits": {
           "images": {
@@ -1872,8 +1879,8 @@
         "type": "chat"
       }
     ],
-    "lastModified": 1794943264000,
-    "etag": "W/\"aaf342fe216399116c33de3f80ff2f3e\"",
-    "checkedAt": 1795630246338
+    "lastModified": 1795689397000,
+    "etag": "W/\"1692aad3c36e9bed0f5a16cd7fe1be29\"",
+    "checkedAt": 1795789216233
   }
 }

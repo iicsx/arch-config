@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "surfaces": [
+    "editor",
+    "sidebar",
+    "tool-cards"
+  ],
+  "composerMetadata": "standard",
+  "density": "compact",
+  "focused": true,
+  "showPid": true,
+  "effortBorderColor": false,
+  "sidebarSections": {
+    "mcp": false,
+    "skills": false,
+    "prompts": false
+  },
+  "footer": "standard"
+}

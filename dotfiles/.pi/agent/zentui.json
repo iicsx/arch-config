@@ -1,0 +1,27 @@
+{
+  "components": {
+    "editor": {
+      "enabled": true,
+      "style": "opencode"
+    },
+    "footer": {
+      "style": "starship"
+    },
+    "workingLine": {
+      "turnSummary": false
+    },
+    "userMessages": {
+      "enabled": true,
+      "style": "framed"
+    },
+    "selectorBorders": {
+      "enabled": false,
+      "style": "zentui",
+      "colorSource": "terminal",
+      "colors": {}
+    }
+  },
+  "icons": {
+    "mode": "nerd"
+  }
+}
