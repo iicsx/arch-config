@@ -35,7 +35,7 @@ hl.window_rule({
   },
   float = true,
   size = "(monitor_w*0.34) (monitor_h*0.4)",
-  move = "((cursor_x)-(monitor_w*0.17) ((cursor_y)-(monitor_h*0.2))",
+  move = "(cursor_x-(monitor_w*0.17)) (cursor_y-(monitor_h*0.2))",
 })
 
 hl.window_rule({
