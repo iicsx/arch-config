@@ -28,6 +28,10 @@ if status is-interactive
     alias s='yay -Ss'
     alias i='yay -S'
     alias u='yay -Syu'
+
+    if command -q bat
+      alias cat="bat"
+    end
     
     if command -q eza
       alias la='eza -la --icons=auto --git'
