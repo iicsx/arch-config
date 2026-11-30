@@ -20,6 +20,9 @@ fl.config({
     warning = 0.2,
     critical = 0.1,
   },
+  tray = {
+    keep_open_on_menu = false
+  },
   city = "Frankfurt",
   place = "Frankfurt"
 })
