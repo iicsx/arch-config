@@ -12,7 +12,7 @@ require("remap")
 
 WITH_CATS = module_exists("nixCats")
 
-local theme_index = 1
+local theme_index = 7
 local themes = {
   "noctalia",
   "poimandres",
