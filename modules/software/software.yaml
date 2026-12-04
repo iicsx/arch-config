@@ -10,6 +10,7 @@ packages:
   - freerdp # Dependency of remmina
   - hledger
   - hledger-ui
+  - pi-coding-agent-bin
   - inkscape
   - khal
   - macchanger
@@ -18,12 +19,12 @@ packages:
   - onlyoffice-bin
   - qutebrowser
   - remmina # RDP Client
-  - thorium-browser-bin # Rarely needed
+  # - thorium-browser-bin # Rarely needed
   - typst
   - unrar
   - usbguard
-  - vesktop-bin
-  - wf-recorder-git
+  # - vesktop-bin
+  - wf-recorder
   - yt-dlp
 
 conflicts: []

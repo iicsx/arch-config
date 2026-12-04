@@ -2,6 +2,7 @@ description: Python
 
 packages:
   - python
+  - pyright
 
 conflicts: []
 

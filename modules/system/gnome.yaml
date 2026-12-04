@@ -4,7 +4,8 @@ packages:
   - eog
   - gnome-control-center
   - gnome-desktop
-  - gnome-network-displays
+  - gnome-keyring
+  # - gnome-network-displays
   - nautilus
   - xdg-desktop-portal-gnome
 

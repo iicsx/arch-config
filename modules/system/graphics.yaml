@@ -4,7 +4,6 @@ packages:
   - vulkan-radeon
   - gst-libav
   - gst-plugin-va
-  - gstreamer-vaapi
 
 conflicts: []
 

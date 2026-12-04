@@ -24,6 +24,7 @@ packages:
   # Basic tools
   - curl
   - git
+  - go # for yay
   - man-db
   - man-pages
   - neovim

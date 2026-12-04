@@ -1,15 +1,17 @@
 description: Foot terminal emulator
 
 packages:
-  - kitty
   # - foot-terminfo
-  - ttf-hack-nerd
-  - zoxide
-  - starship
+  - difftastic
+  - eza
   - fastfetch
   - fzf
   - git-delta
+  - kitty
   - less
+  - starship
+  - ttf-hack-nerd
+  - zoxide
 
 conflicts: []
 

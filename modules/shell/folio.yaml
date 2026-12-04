@@ -1,0 +1,17 @@
+description: Folio Quickshell Config
+
+packages:
+  - adw-gtk-theme
+  - brightnessctl
+  - cage
+  - fprintd
+  - nwg-look
+  - otf-departure-mono
+  - pam-fprint-grosshack
+  - papirus-icon-theme
+  - quickshell
+  - socat
+
+conflicts: []
+
+post_install_hook: ""

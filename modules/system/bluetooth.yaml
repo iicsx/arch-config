@@ -2,6 +2,7 @@ description: Bluetooth related packages
 
 packages:
   - blueman
+  - bluez
   - bluez-utils
 
 conflicts: []

@@ -2,6 +2,8 @@ description: Audio related packages
 
 packages:
   - alsa-utils
+  - gst-plugin-pipewire
+  - libpulse
   - pavucontrol
   - pipewire
   - pipewire-alsa

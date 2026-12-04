@@ -4,9 +4,10 @@ packages:
   - amd-ucode
   - bibata-cursor-theme
   - breeze-icons
-  - cups
   - cnijfilter2 # canon printer support
+  - cups
   - cyme
+  - devtools
   - dmidecode
   - easy-rsa
   - efibootmgr
@@ -19,13 +20,16 @@ packages:
   - libva-utils
   - lsof
   - ly
+  - mkinitcpio
   - msmtp
   - noto-fonts-cjk
   - noto-fonts-emoji
-  - pass
   - pacman-contrib
+  - pass
   - perl-image-exiftool
   - qt5-wayland
+  - sudo
+  - wpa_supplicant
   - xorg-xhost
   # Check these
   - python-adblock

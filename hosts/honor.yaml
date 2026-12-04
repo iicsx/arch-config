@@ -7,26 +7,25 @@ import: []
 enabled_modules:
   - browser/browser
   - dev
-  - editor/lsp
-  - editor/nvim
-  - editor/obsidian
-  - gaming/steam
-  - hardware/hardware
-  - shell/hyprland
-  - shell/noctalia
-  - software/software
-  - software/work
-  - software/uni
-  - system
-  - terminal/shell
-  - terminal/emulator
-  - virtualization/vm
+  - dev/haskell
   - dev/java
   - dev/js
   - dev/python
   - dev/rust
   - dev/sh
   - dev/yaml
+  - editor/lsp
+  - editor/nvim
+  - editor/obsidian
+  # - gaming/steam
+  - hardware/hardware
+  - shell/folio
+  - shell/hyprland
+  # - shell/noctalia
+  - software/software
+  - software/uni
+  - software/work
+  - system
   - system/audio
   - system/bluetooth
   - system/gnome
@@ -34,6 +33,9 @@ enabled_modules:
   - system/mail
   - system/misc
   - system/network
+  - terminal/emulator
+  - terminal/shell
+  - virtualization/vm
 
 packages: []
 exclude: []

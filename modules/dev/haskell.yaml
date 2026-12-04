@@ -1,0 +1,10 @@
+description: Haskell
+
+packages:
+  - ghc
+  - haskell-language-server
+  - tree-sitter-haskell
+
+conflicts: []
+
+post_install_hook: ""
