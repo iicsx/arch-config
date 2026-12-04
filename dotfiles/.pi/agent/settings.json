@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.8.0",
   "packages": [
     "npm:@maplezzk/pi-interactive-subagents",
     "npm:pi-zentui",
@@ -20,7 +20,7 @@
     "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.7",
     "{\"source\":\"npm:pi-slate\",\"scope\":\"user\"}": "0.4.1",
     "{\"source\":\"npm:pi-tui-prompt-box\",\"scope\":\"user\"}": "0.2.0",
-    "{\"source\":\"npm:@saifymatteo/pi-codeblock-borders\",\"scope\":\"user\"}": "0.1.5"
+    "{\"source\":\"npm:@saifymatteo/pi-codeblock-borders\",\"scope\":\"user\"}": "0.1.6"
   },
   "defaultThinkingLevel": "medium",
   "kendex": {
