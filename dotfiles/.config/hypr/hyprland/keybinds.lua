@@ -34,7 +34,6 @@ require("hyprland.per-desktop-binds.folio")
 hl.bind("CTRL+SUPER + V",
   hl.dsp.exec_cmd("pkill fuzzel || cliphist list | fuzzel  --match-mode fzf --dmenu | cliphist decode | wl-copy"))
 hl.bind("SUPER + Period", hl.dsp.exec_cmd("pkill fuzzel || ~/.local/bin/fuzzel-emoji"))
-hl.bind("CTRL+SHIFT+ALT + Delete", hl.dsp.exec_cmd("pkill wlogout || wlogout -p layer-shell"))
 hl.bind("CTRL+SUPER + P", hl.dsp.exec_cmd("~/.config/hypr/scripts/grimblast.sh --freeze copy area"))
 hl.bind("SUPER+SHIFT + P", hl.dsp.exec_cmd("grim -g \"$(slurp)\" - | swappy -f -"))
 -- OCR
@@ -106,9 +105,11 @@ hl.bind("SUPER + mouse_up", hl.dsp.focus({ workspace = "+1" }))
 hl.bind("SUPER + mouse_down", hl.dsp.focus({ workspace = -1 }))
 hl.bind("CTRL+SUPER + mouse_up", hl.dsp.focus({ workspace = "r+1" }))
 hl.bind("CTRL+SUPER + mouse_down", hl.dsp.focus({ workspace = "r-1" }))
---/# bind = CTRL+SUPER, ←/→,, # Workspace: focus left/right
-hl.bind("CTRL+SUPER + Right", hl.dsp.focus({ workspace = "r+1" }))
-hl.bind("CTRL+SUPER + Left", hl.dsp.focus({ workspace = "r-1" }))
+--/# bind = CTRL+SUPER+(←/→/↑/↓), # Resize active
+hl.bind("CTRL+SUPER + Right", hl.dsp.window.resize({ x = 50, y = 0, relative = true }))
+hl.bind("CTRL+SUPER + Left", hl.dsp.window.resize({ x = -50, y = 0, relative = true }))
+hl.bind("CTRL+SUPER + Up", hl.dsp.window.resize({ x = 0, y = -50, relative = true }))
+hl.bind("CTRL+SUPER + Down", hl.dsp.window.resize({ x = 0, y = 50, relative = true }))
 --/# bind = CTRL+SUPER+ALT, ←/→,, # Workspace: focus non-empty left/right
 hl.bind("CTRL+SUPER+ALT + Right", hl.dsp.focus({ workspace = "m+1" }))
 hl.bind("CTRL+SUPER+ALT + Left", hl.dsp.focus({ workspace = "m-1" }))
@@ -152,8 +153,6 @@ hl.bind("CTRL+SUPER+SHIFT + Right", hl.dsp.window.move({ workspace = "r+1" }))
 hl.bind("CTRL+SUPER+SHIFT + Left", hl.dsp.window.move({ workspace = "r-1" }))
 hl.bind("CTRL+SUPER + BracketLeft", hl.dsp.focus({ workspace = -1 }))
 hl.bind("CTRL+SUPER + BracketRight", hl.dsp.focus({ workspace = "+1" }))
-hl.bind("CTRL+SUPER + Up", hl.dsp.focus({ workspace = "r-5" }))
-hl.bind("CTRL+SUPER + Down", hl.dsp.focus({ workspace = "r+5" }))
 --/# bind = SUPER+SHIFT, Scroll ↑/↓,, # Window: move to workspace left/right
 hl.bind("SUPER+SHIFT + mouse_down", hl.dsp.window.move({ workspace = "r-1" }))
 hl.bind("SUPER+SHIFT + mouse_up", hl.dsp.window.move({ workspace = "r+1" }))
