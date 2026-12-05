@@ -419,3 +419,9 @@ hl.window_rule({
   workspace = "8",
   fullscreen = true,
 })
+
+hl.layer_rule({
+  match = { namespace = "startup-cover" },
+  name = "startup-cover-no-anim",
+  no_anim = true,
+})

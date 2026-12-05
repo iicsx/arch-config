@@ -234,6 +234,7 @@ hl.config({
     initial_workspace_tracking = false,
     disable_splash_rendering = true,
     disable_hyprland_logo = true,
+    background_color = "0xff000000",
   },
   debug = {
     vfr = 1,

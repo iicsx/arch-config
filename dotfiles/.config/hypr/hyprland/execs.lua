@@ -22,9 +22,9 @@
 -- Cursor
 
 hl.on("hyprland.start", function()
+  hl.exec_cmd("qs -c folio")
   hl.exec_cmd("swww-daemon --format xrgb")
   --hl.exec_cmd("noctalia")
-  hl.exec_cmd("qs -c folio")
   hl.exec_cmd("blueman-applet &")
   hl.exec_cmd("fcitx5")
   hl.exec_cmd("gnome-keyring-daemon --start --components=secrets")
@@ -38,4 +38,7 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("wl-paste --type text --watch cliphist store")
   hl.exec_cmd("wl-paste --type image --watch cliphist store")
   hl.exec_cmd("hyprctl setcursor Bibata-Modern-Classic 24")
+
+  hl.config({ cursor = { invisible = true } })
+  hl.exec_cmd([[sh -c "sleep 1; hyprctl eval 'hl.config({ cursor = { invisible = false } })'"]])
 end)
